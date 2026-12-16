@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="jepa-train-title jepa-train-desc">
+  <title id="jepa-train-title">How JEPA Training Works: Four-Step Latent Loop and Three Generations of Collapse Prevention</title>
+  <desc id="jepa-train-desc">Diagram showing the four-step Joint-Embedding Predictive Architecture latent training loop on top and the three-generation evolution of representation collapse prevention from EMA heuristics to LeJEPA SIGReg and Junhan Sun's SADL Supply And Demand Loss on the bottom.</desc>
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#081520"/>
+    </linearGradient>
+    <linearGradient id="top-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="bot-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.20"/>
+    </linearGradient>
+    <marker id="arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arr-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="540" rx="14" fill="url(#tbg)"/>
+  <rect x="1" y="1" width="958" height="538" rx="13" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="480" y="36" text-anchor="middle" fill="#f8fafc" font-family="Space Grotesk, Manrope, system-ui, sans-serif" font-size="18.5" font-weight="700">How JEPA Trains: Latent Prediction Loop &amp; Collapse Prevention Evolution</text>
+  <text x="480" y="56" text-anchor="middle" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="12">Predicting abstract embeddings with zero pixel decoder -- and keeping encoder variance alive from epoch 1</text>
+
+  <!-- TOP PANEL: 4-Step Training Loop -->
+  <rect x="24" y="72" width="912" height="222" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.42" stroke-width="1.3"/>
+  <rect x="24" y="72" width="912" height="34" rx="12" fill="url(#top-hdr)"/>
+  <text x="480" y="94" text-anchor="middle" fill="#67e8f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Part A: Core Four-Step Latent-Space Training Loop (No Generative Decoder)</text>
+
+  <!-- Step 1: Mask / Slice -->
+  <rect x="42" y="124" width="150" height="148" rx="8" fill="#162033" stroke="#334155" stroke-width="1"/>
+  <text x="117" y="145" text-anchor="middle" fill="#67e8f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="11.5" font-weight="700">1. MASK / SLICE</text>
+  <rect x="56" y="158" width="122" height="44" rx="6" fill="#0c2635" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="117" y="177" text-anchor="middle" fill="#f1f5f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">Context (x)</text>
+  <text x="117" y="193" text-anchor="middle" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.5">Visible frames / state</text>
+  <rect x="56" y="214" width="122" height="44" rx="6" fill="#112922" stroke="#10b981" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="117" y="233" text-anchor="middle" fill="#f1f5f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">Target (y)</text>
+  <text x="117" y="249" text-anchor="middle" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.5">Masked / future slice</text>
+
+  <!-- Arrows Step 1 -> Step 2 -->
+  <line x1="178" y1="180" x2="226" y2="180" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-c)"/>
+  <line x1="178" y1="236" x2="226" y2="236" stroke="#10b981" stroke-width="2" marker-end="url(#arr-e)"/>
+
+  <!-- Step 2: Dual Encoding -->
+  <rect x="228" y="124" width="196" height="148" rx="8" fill="#162033" stroke="#334155" stroke-width="1"/>
+  <text x="326" y="145" text-anchor="middle" fill="#67e8f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="11.5" font-weight="700">2. DUAL ENCODING</text>
+  <rect x="242" y="158" width="168" height="44" rx="6" fill="#0c2635" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="326" y="177" text-anchor="middle" fill="#e2e8f0" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">Context Encoder -&gt; s_x</text>
+  <text x="326" y="193" text-anchor="middle" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.2">Outputs latent H (SADL guarded)</text>
+  <rect x="242" y="214" width="168" height="44" rx="6" fill="#112922" stroke="#10b981" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="326" y="233" text-anchor="middle" fill="#e2e8f0" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">Target Encoder -&gt; s_y</text>
+  <text x="326" y="249" text-anchor="middle" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.2">Abstract target state (no pixels)</text>
+
+  <!-- Arrows Step 2 -> Step 3 / 4 -->
+  <line x1="410" y1="180" x2="458" y2="180" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-c)"/>
+  <line x1="410" y1="236" x2="722" y2="236" stroke="#10b981" stroke-width="2" marker-end="url(#arr-e)"/>
+
+  <!-- Step 3: Latent Predictor -->
+  <rect x="460" y="124" width="222" height="92" rx="8" fill="#182038" stroke="#a78bfa" stroke-opacity="0.65" stroke-width="1.2"/>
+  <text x="571" y="145" text-anchor="middle" fill="#ddd6fe" font-family="Space Grotesk, system-ui, sans-serif" font-size="11.5" font-weight="700">3. LATENT PREDICTOR</text>
+  <text x="571" y="167" text-anchor="middle" fill="#f8fafc" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">Predictor(s_x, a / pos) -&gt; s_hat_y</text>
+  <text x="571" y="186" text-anchor="middle" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.6">Conditioned on action, pose, or mask coords</text>
+  <text x="571" y="203" text-anchor="middle" fill="#34d399" font-family="Manrope, system-ui, sans-serif" font-size="10.4">INTACT joins intent-to-action head here</text>
+
+  <!-- Arrow Step 3 -> Step 4 -->
+  <line x1="682" y1="176" x2="722" y2="176" stroke="#f59e0b" stroke-width="2" marker-end="url(#arr-a)"/>
+
+  <!-- Step 4: Loss + Regularizer -->
+  <rect x="724" y="124" width="194" height="148" rx="8" fill="#1f1b2c" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="1.3"/>
+  <text x="821" y="145" text-anchor="middle" fill="#fde68a" font-family="Space Grotesk, system-ui, sans-serif" font-size="11.5" font-weight="700">4. LATENT LOSS + REG</text>
+  <text x="821" y="170" text-anchor="middle" fill="#f8fafc" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">L1 / L2(s_hat_y, s_y)</text>
+  <text x="821" y="189" text-anchor="middle" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.5">+ Demand Reg D(Z) [SIGReg]</text>
+  <text x="821" y="206" text-anchor="middle" fill="#6ee7b7" font-family="Manrope, system-ui, sans-serif" font-size="10.5">+ Supply Reg S(H, sg(Z)) [SADL]</text>
+  <rect x="738" y="220" width="166" height="38" rx="6" fill="#0d2620" stroke="#10b981" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="821" y="237" text-anchor="middle" fill="#a7f3d0" font-family="Space Grotesk, system-ui, sans-serif" font-size="10.5" font-weight="700">Zero pixel / token decoder</text>
+  <text x="821" y="251" text-anchor="middle" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="9.8">Prevents trivial constant collapse</text>
+
+  <!-- BOTTOM PANEL: 3-Gen Collapse Prevention -->
+  <rect x="24" y="308" width="912" height="210" rx="12" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.3"/>
+  <rect x="24" y="308" width="912" height="34" rx="12" fill="url(#bot-hdr)"/>
+  <text x="480" y="330" text-anchor="middle" fill="#e2e8f0" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Part B: Three Generations of Collapse Prevention (2023 to Late 2026)</text>
+
+  <!-- Gen 1 -->
+  <rect x="42" y="356" width="282" height="146" rx="8" fill="#162033" stroke="#475569" stroke-width="1"/>
+  <rect x="42" y="356" width="282" height="4" rx="2" fill="#f59e0b"/>
+  <text x="56" y="380" fill="#fde68a" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">Gen 1: Early JEPA (2023-2024)</text>
+  <text x="56" y="399" fill="#f1f5f9" font-family="Manrope, system-ui, sans-serif" font-size="11.2" font-weight="700">Method: EMA + Stop-Gradient</text>
+  <text x="56" y="420" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Used in I-JEPA and V-JEPA</text>
+  <text x="56" y="438" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Target encoder tracks EMA weights</text>
+  <text x="56" y="456" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Sensitive LR &amp; momentum schedules</text>
+  <text x="56" y="484" fill="#fca5a5" font-family="Manrope, system-ui, sans-serif" font-size="10.5">Limit: Heuristic tuning; fragile at scale</text>
+
+  <!-- Gen 2 -->
+  <rect x="339" y="356" width="282" height="146" rx="8" fill="#132238" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="339" y="356" width="282" height="4" rx="2" fill="#22d3ee"/>
+  <text x="353" y="380" fill="#67e8f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">Gen 2: LeJEPA (Nov 2025)</text>
+  <text x="353" y="399" fill="#f1f5f9" font-family="Manrope, system-ui, sans-serif" font-size="11.2" font-weight="700">Method: SIGReg (arXiv:2511.08544)</text>
+  <text x="353" y="420" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Removes EMA &amp; stop-gradient hacks</text>
+  <text x="353" y="438" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Random 1D sketches -&gt; Gaussian fit</text>
+  <text x="353" y="456" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Linear time/memory (~50 LOC core)</text>
+  <text x="353" y="484" fill="#fde68a" font-family="Manrope, system-ui, sans-serif" font-size="10.5">Gap: BatchNorm projector can hide H collapse</text>
+
+  <!-- Gen 3 -->
+  <rect x="636" y="356" width="282" height="146" rx="8" fill="#0d2620" stroke="#10b981" stroke-opacity="0.7" stroke-width="1.2"/>
+  <rect x="636" y="356" width="282" height="4" rx="2" fill="#10b981"/>
+  <text x="650" y="380" fill="#6ee7b7" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">Gen 3: SADL (Nov 2026)</text>
+  <text x="650" y="399" fill="#f1f5f9" font-family="Manrope, system-ui, sans-serif" font-size="11.2" font-weight="700">Method: Supply &amp; Demand (2611.21596)</text>
+  <text x="650" y="420" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Compares H supply vs. Z demand</text>
+  <text x="650" y="438" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Zero extra params; 0.5-0.8 % step cost</text>
+  <text x="650" y="456" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="10.8">- Drops seed collapse: 50 % -&gt; 0 %</text>
+  <text x="650" y="484" fill="#34d399" font-family="Manrope, system-ui, sans-serif" font-size="10.5">Result: 3.4x to 6.4x higher epoch-1 rank</text>
+</svg>

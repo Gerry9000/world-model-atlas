@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="impact-gates-title impact-gates-desc">
+  <title id="impact-gates-title">Potential Ramifications of Solved Multimodal JEPA vs. Falsifiable Proof Gates</title>
+  <desc id="impact-gates-desc">Two-panel engineering rubric mapping five structural shockwaves if multimodal JEPA scales against six concrete benchmark and reproducibility gates required before calling the problem solved.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="60%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#0c1122"/>
+    </linearGradient>
+    <linearGradient id="head-left" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="head-right" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" rx="14" fill="url(#bg2)"/>
+  <rect x="1" y="1" width="958" height="538" rx="13" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="480" y="38" text-anchor="middle" fill="#f8fafc" font-family="Space Grotesk, Manrope, system-ui, sans-serif" font-size="19" font-weight="700">If Multimodal JEPA Holds Up: Five Shockwaves vs. Six Proof Gates</text>
+  <text x="480" y="60" text-anchor="middle" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="12.5">Separating architectural upside from unverified social-media claims</text>
+
+  <!-- LEFT COLUMN: 5 Shockwaves -->
+  <rect x="26" y="80" width="444" height="436" rx="12" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.3"/>
+  <rect x="26" y="80" width="444" height="38" rx="12" fill="url(#head-left)"/>
+  <text x="248" y="104" text-anchor="middle" fill="#34d399" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="700">If Verified: 5 Structural Ramifications</text>
+
+  <!-- Card 1 -->
+  <rect x="44" y="132" width="408" height="66" rx="8" fill="#13222e" stroke="#14b8a6" stroke-opacity="0.5" stroke-width="1"/>
+  <rect x="44" y="132" width="5" height="66" rx="2" fill="#10b981"/>
+  <text x="62" y="153" fill="#f1f5f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">1. Embodied Robotics Shifts From VLAs to World Models</text>
+  <text x="62" y="172" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11.2">Zero-shot physics from video + millisecond search-free control</text>
+  <text x="62" y="188" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.8">Replaces brittle teleoperation scaling for unstructured homes &amp; shops</text>
+
+  <!-- Card 2 -->
+  <rect x="44" y="208" width="408" height="66" rx="8" fill="#13222e" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1"/>
+  <rect x="44" y="208" width="5" height="66" rx="2" fill="#22d3ee"/>
+  <text x="62" y="229" fill="#f1f5f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">2. Latent Planning Challenges Token-by-Token Reasoning</text>
+  <text x="62" y="248" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11.2">Plan in compact embeddings first; decode text only when needed</text>
+  <text x="62" y="264" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.8">Cuts wasted decode compute and reduces surface-level hallucination</text>
+
+  <!-- Card 3 -->
+  <rect x="44" y="284" width="408" height="66" rx="8" fill="#13222e" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+  <rect x="44" y="284" width="5" height="66" rx="2" fill="#38bdf8"/>
+  <text x="62" y="305" fill="#f1f5f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">3. Unified Cross-Modal ("Platonic") Representation</text>
+  <text x="62" y="324" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11.2">Vision, audio, text, and motor state share one latent geometry</text>
+  <text x="62" y="340" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.8">Replaces stitched VLM adapters with native cross-sensory transfer</text>
+
+  <!-- Card 4 -->
+  <rect x="44" y="360" width="408" height="66" rx="8" fill="#13222e" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1"/>
+  <rect x="44" y="360" width="5" height="66" rx="2" fill="#a78bfa"/>
+  <text x="62" y="381" fill="#f1f5f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">4. Capex &amp; Edge Compute Reset</text>
+  <text x="62" y="400" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11.2">Higher data efficiency + selective decoding lowers inference burn</text>
+  <text x="62" y="416" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.8">More capable edge models on onboard robot and workstation GPUs</text>
+
+  <!-- Card 5 -->
+  <rect x="44" y="436" width="408" height="66" rx="8" fill="#13222e" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="1"/>
+  <rect x="44" y="436" width="5" height="66" rx="2" fill="#f59e0b"/>
+  <text x="62" y="457" fill="#f1f5f9" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5" font-weight="700">5. Global Open-Source Replication Sprint</text>
+  <text x="62" y="476" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11.2">Open code from an academic lab undercuts closed LLM-only moats</text>
+  <text x="62" y="492" fill="#94a3b8" font-family="Manrope, system-ui, sans-serif" font-size="10.8">Accelerates AMI Labs, robotics startups, and open-weight ecosystems</text>
+
+  <!-- RIGHT COLUMN: 6 Proof Gates -->
+  <rect x="490" y="80" width="444" height="436" rx="12" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1.3"/>
+  <rect x="490" y="80" width="444" height="38" rx="12" fill="url(#head-right)"/>
+  <text x="712" y="104" text-anchor="middle" fill="#ddd6fe" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="700">Reality Check: 6 Proof Gates Before Believing</text>
+
+  <!-- Gate 1 -->
+  <rect x="508" y="132" width="408" height="54" rx="8" fill="#181c30" stroke="#475569" stroke-width="1"/>
+  <text x="524" y="153" fill="#fde68a" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">GATE 1: Reproducible Open Code &amp; Multi-Seed Runs</text>
+  <text x="524" y="172" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11">Independent labs reproduce training without cherry-picked seeds</text>
+
+  <!-- Gate 2 -->
+  <rect x="508" y="196" width="408" height="54" rx="8" fill="#181c30" stroke="#475569" stroke-width="1"/>
+  <text x="524" y="217" fill="#fde68a" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">GATE 2: Zero Collapse + Zero Slow-Feature Blindness</text>
+  <text x="524" y="236" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11">Retains fine-grained fast motion, tiny objects, and contact dynamics</text>
+
+  <!-- Gate 3 -->
+  <rect x="508" y="260" width="408" height="54" rx="8" fill="#181c30" stroke="#475569" stroke-width="1"/>
+  <text x="524" y="281" fill="#fde68a" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">GATE 3: True Multimodal Transfer (Not Just Video)</text>
+  <text x="524" y="300" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11">Unified space works on vision, language, audio, and symbolic reasoning</text>
+
+  <!-- Gate 4 -->
+  <rect x="508" y="324" width="408" height="54" rx="8" fill="#181c30" stroke="#475569" stroke-width="1"/>
+  <text x="524" y="345" fill="#fde68a" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">GATE 4: Multi-Step Long-Horizon Planning</text>
+  <text x="524" y="364" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11">Hierarchical plans hold over minutes, not just 2-second clip rollouts</text>
+
+  <!-- Gate 5 -->
+  <rect x="508" y="388" width="408" height="54" rx="8" fill="#181c30" stroke="#475569" stroke-width="1"/>
+  <text x="524" y="409" fill="#fde68a" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">GATE 5: Out-of-Distribution Physical Hardware</text>
+  <text x="524" y="428" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11">Unseen robots, cluttered kitchens, deformable cloth, lighting shifts</text>
+
+  <!-- Gate 6 -->
+  <rect x="508" y="452" width="408" height="50" rx="8" fill="#181c30" stroke="#475569" stroke-width="1"/>
+  <text x="524" y="472" fill="#fde68a" font-family="Space Grotesk, system-ui, sans-serif" font-size="12" font-weight="700">GATE 6: Held-Out Head-to-Head vs. VLAs &amp; Frontier LLMs</text>
+  <text x="524" y="490" fill="#cbd5e1" font-family="Manrope, system-ui, sans-serif" font-size="11">Beats V-JEPA 2.1, VL-JEPA, pi0/GR00T/Helix, and LLMs on public suites</text>
+</svg>
