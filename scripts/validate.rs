@@ -7,7 +7,7 @@ edition = "2024"
 serde_json = "1.0.157"
 ---
 
-// Purpose: Validate world-model-atlas README, media refs, Schema 0.0.1 catalog, and snapshot digest.
+// Purpose: Validate world-model-atlas README, media refs, Schema 0.0.2 catalog, and snapshot digest.
 // Why not native: Enforces TOC anchors, zero HTML tables, 3-tier pillar/license schema, and snapshot parity.
 // Non-goals: Network link crawling.
 // LOC ceiling <= 250.
@@ -90,8 +90,8 @@ fn validate_catalog_and_snapshot(root: &Path, errors: &mut Vec<String>) {
         Ok(v) => v,
         Err(e) => { errors.push(format!("Invalid JSON in data/world-model-catalog.json: {e}")); return; }
     };
-    if data.get("schema_version").and_then(Value::as_str) != Some("0.0.1") {
-        errors.push("data/world-model-catalog.json must declare schema_version '0.0.1'".to_owned());
+    if data.get("schema_version").and_then(Value::as_str) != Some("0.0.2") {
+        errors.push("data/world-model-catalog.json must declare schema_version '0.0.2'".to_owned());
     }
     if data.get("verification_gates").and_then(Value::as_array).map_or(0, Vec::len) != 6 {
         errors.push("data/world-model-catalog.json must declare exactly 6 verification_gates".to_owned());
@@ -189,7 +189,7 @@ fn main() -> ExitCode {
             ExitCode::from(1)
         }
         ValidationOutcome::Complete(_) => {
-            println!("Quality Gate PASSED: Zero em dashes, zero HTML tables, TOC anchors, media, Schema 0.0.1 catalog, and snapshot digest verified.");
+            println!("Quality Gate PASSED: Zero em dashes, zero HTML tables, TOC anchors, media, Schema 0.0.2 catalog, and snapshot digest verified.");
             ExitCode::SUCCESS
         }
     }
@@ -215,7 +215,7 @@ mod tests {
             fs::write(path.join("data/world-models-v1.json"), r#"{"snapshot_sha256":"abc123"}"#).unwrap();
             fs::write(
                 path.join("data/world-model-catalog.json"),
-                r#"{"schema_version":"0.0.1","research_atlas_snapshot_sha256":"abc123","verification_gates":[1,2,3,4,5,6],"entries":[{"id":"e1","name":"V-JEPA 2","tier":"J","research_pillar":"core_jepa","status":"verified","modalities":["video"],"open_weights":true,"licenses":{"arxiv_metadata":"CC0-1.0","code":"MIT","weights":"MIT"},"summary":"Video JEPA"}]}"#,
+                r#"{"schema_version":"0.0.2","research_atlas_snapshot_sha256":"abc123","verification_gates":[1,2,3,4,5,6],"entries":[{"id":"e1","name":"V-JEPA 2","tier":"J","research_pillar":"core_jepa","status":"verified","modalities":["video"],"open_weights":true,"licenses":{"arxiv_metadata":"CC0-1.0","code":"MIT","weights":"MIT"},"summary":"Video JEPA"}]}"#,
             ).unwrap();
             fs::create_dir_all(path.join("media")).unwrap();
             fs::write(path.join("media/demo.svg"), "<svg/>").unwrap();
@@ -237,7 +237,7 @@ mod tests {
         fs::write(r.0.join("README.md"), "# Overview\n\u{2014}\n<table></table>\n[Bad](#nope)\n<img src='media/missing.svg'>\n").unwrap();
         fs::write(r.0.join("data/world-model-catalog.json"), r#"{"schema_version":"1.0.0","research_atlas_snapshot_sha256":"wrong","verification_gates":[],"entries":[{"id":"e1","name":"X","tier":"Z","research_pillar":"bad","status":"verified","summary":"s"}]}"#).unwrap();
         let ValidationOutcome::Complete(errs) = validate_repository(&r.0) else { panic!() };
-        for needle in ["em dash", "<table>", "#nope", "media/missing.svg", "0.0.1", "6 verification_gates", "invalid tier", "invalid research_pillar", "Snapshot sha256 mismatch"] {
+        for needle in ["em dash", "<table>", "#nope", "media/missing.svg", "0.0.2", "6 verification_gates", "invalid tier", "invalid research_pillar", "Snapshot sha256 mismatch"] {
             assert!(errs.iter().any(|e| e.contains(needle)), "missing '{needle}' in {errs:?}");
         }
     }

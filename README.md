@@ -2,14 +2,14 @@
 
 > A curated, 3-tier research atlas, open-weights checkpoint index, collapse-prevention benchmark ledger, and six-gate verification tracker for Joint-Embedding Predictive Architectures (JEPA) and latent world models.
 
-**Web Explorer:** [`https://gerryburde.com/world-model-atlas/`](https://gerryburde.com/world-model-atlas/) &middot; **Catalog (`v0.0.1`):** [`data/world-model-catalog.json`](data/world-model-catalog.json) (`40` entries) &middot; **arXiv Snapshot (`world-models-v1`):** [`data/world-models-v1.json`](data/world-models-v1.json) (`37` papers, `SHA-256: 0e2e9994fcf9...`)
+**Web Explorer:** [`https://gerryburde.com/world-model-atlas/`](https://gerryburde.com/world-model-atlas/) &middot; **Catalog (`v0.0.2`):** [`data/world-model-catalog.json`](data/world-model-catalog.json) (`64` entries) &middot; **arXiv Snapshot (`world-models-v1`):** [`data/world-models-v1.json`](data/world-models-v1.json) (`60` papers, `SHA-256: e6d6ac6b1196...`)
 
 A **Joint-Embedding Predictive Architecture (JEPA)** learns how physical and computational systems evolve by predicting abstract future representations in latent space rather than reconstructing raw pixels or discrete tokens. To keep the thesis sharp while giving engineers honest baselines, this atlas enforces a **three-tier admission boundary** ([`docs/curation-standards.md`](docs/curation-standards.md)):
 
-- **Tier J (JEPA Core & Domain Extensions):** Target-encoder latent prediction without pixel or token reconstruction (`18` entries).
+- **Tier J (JEPA Core & Domain Extensions):** Target-encoder latent prediction without pixel or token reconstruction (`41` entries).
 - **Tier L (Latent World Models, Non-JEPA):** Learned latent dynamics queried for control, web/code lookahead, or scientific rollout (`7` entries).
 - **Tier G (Generative Interactive Comparison Tier):** Closed-loop action-conditioned video/token generators kept in a separate comparison section so pixel likelihood never blurs into latent predictability (`8` entries). Non-interactive text-to-video models are excluded.
-- **Benchmarks (`Tier B`) & Pre-Release Claims (`Tier C`):** Concrete evaluation suites (`6` entries) and quarantined social-media claims (`1` entry) audited against our canonical 6 Verification Gates.
+- **Benchmarks (`Tier B`) & Pre-Release Claims (`Tier C`):** Concrete evaluation suites (`6` entries) and quarantined social-media claims / unofficial audits (`2` entries) audited against our canonical 6 Verification Gates.
 
 ---
 
@@ -44,7 +44,18 @@ A **Joint-Embedding Predictive Architecture (JEPA)** learns how physical and com
 - **[LeWorldModel (`LeWM`)](https://arxiv.org/abs/2603.19312)** *(Maes, Le Lidec, Scieur, LeCun, Balestriero, 2026-03)* &middot; [HF `quentinll/lewm-pusht`](https://huggingface.co/quentinll/lewm-pusht) -- Stable end-to-end pixel JEPA in two loss terms (`~15 million` params, single-GPU trainable, plans up to **48x faster** than foundation-model world models).
 - **[`zju3dv/INTACT-JEPA`](https://github.com/zju3dv/INTACT-JEPA)** *(Python, MIT, ⭐ 462)* &middot; [`arXiv:2607.26056`](https://arxiv.org/abs/2607.26056) &middot; [HF `INTACT-JEPA/INTACT`](https://huggingface.co/INTACT-JEPA/INTACT) -- Search-free intent-to-action operator running in **2.9 ms to 5.5 ms** (~300x faster than 1.48 s CEM) with 95.3 % to 95.6 % macro success.
 - **[VL-JEPA (Vision-Language JEPA)](https://arxiv.org/abs/2512.10942)** *(Chen, LeCun, Fung et al., 2025-12)* -- Predicts continuous target text embeddings with **50 % fewer trainable parameters** (`1.6B`) and **2.85x fewer text decoding calls** via selective decoding.
-- **[The Platonic Representation Hypothesis](https://arxiv.org/abs/2405.07987)** *(Huh, Cheung, Wang, Isola, MIT, ICML 2024)* -- Surveys converging internal similarity geometry across independently scaled vision and language networks.
+- **[`facebookresearch/eb_jepa` (EB-JEPA Library)](https://github.com/facebookresearch/eb_jepa)** *(Python, Apache-2.0, ⭐ 833)* &middot; [`arXiv:2602.03604`](https://arxiv.org/abs/2602.03604) -- Modular Meta FAIR open-source library for single-GPU energy-based JEPAs across images, video dynamics, and action-conditioned planning.
+- **[`kevinghst/H-JEPA` (Hierarchical JEPA)](https://github.com/kevinghst/H-JEPA)** *(Python, MIT, ⭐ 264)* &middot; [`arXiv:2610.06805`](https://arxiv.org/abs/2610.06805) -- End-to-end hierarchical action-conditioned JEPA world models for long-horizon visual planning, realizing LeCun's 2022 `H-JEPA` blueprint.
+- **[`galilai-group/cjepa` (Causal-JEPA)](https://github.com/galilai-group/cjepa)** *(Python, ⭐ 270)* &middot; [`arXiv:2602.11389`](https://arxiv.org/abs/2602.11389) -- Object-level latent masking inducing causal interaction dynamics (+20 % counterfactual VQA, 1 % of patch latent features).
+- **[`galilai-group/counterfactual-WM` (Counterfactual World Models)](https://github.com/galilai-group/counterfactual-WM)** *(Python, MIT, ⭐ 76)* &middot; [`arXiv:2611.24778`](https://arxiv.org/abs/2611.24778) -- Residual reuse enabling Pearl rung-3 counterfactual "what if" reasoning inside JEPAs without paired counterfactual training data.
+- **[`facebookresearch/robo_jepa` (RoboJEPA)](https://github.com/facebookresearch/robo_jepa)** *(Python, ⭐ 110)* &middot; [`arXiv:2610.10515`](https://arxiv.org/abs/2610.10515) -- Scaling laws for robotic latent world models built over frozen V-JEPA visual encoders across manipulation datasets.
+- **[JEPA-WAM](https://arxiv.org/abs/2608.09381)** *(Lin, He, Bao, Zhao et al., 2026-08)* -- Integrates JEPA physical-future prediction directly into Vision-Language-Action (VLA) robot policies.
+- **[`HaoranZhuExplorer/AD-E2E-JEPA` (Autonomous Driving JEPA)](https://github.com/HaoranZhuExplorer/AD-E2E-JEPA)** *(Python, Apache-2.0, ⭐ 85)* &middot; [`arXiv:2609.34085`](https://arxiv.org/abs/2609.34085) -- End-to-end latent autonomous driving JEPA counterpart to generative driving world models (`GAIA-1`/`GAIA-2`).
+- **[`Gen-Verse/JEPA-Anything`](https://github.com/Gen-Verse/JEPA-Anything)** *(Python, Apache-2.0, ⭐ 434)* &middot; [`arXiv:2609.20800`](https://arxiv.org/abs/2609.20800) -- Domain-agnostic Orthogonal Predictive Factorization (`OPF`) across 7 scientific and physical worlds (vision, biology, clinical, control, molecules, physics, weather).
+- **[UniJEPA](https://arxiv.org/abs/2608.07409)** *(2026-08)* &middot; **[IWM (Image World Models)](https://arxiv.org/abs/2403.00504)** *(Garrido, Assran, Ballas, Bardes, LeCun, 2024-03)* -- Unifying masked spatial JEPA, photometric transformation world models, and temporal/action video JEPAs.
+- **[`galilai-group/llm-jepa` (LLM-JEPA)](https://github.com/galilai-group/llm-jepa)** *(Python, Apache-2.0, ⭐ 373)* &middot; [`arXiv:2509.14252`](https://arxiv.org/abs/2509.14252) -- Pairs JEPA latent prediction with LLM pretraining and fine-tuning across Llama 3, Gemma 2, and OLMo.
+- **[JEPA-Reasoner](https://arxiv.org/abs/2512.19171)** *(Liu, Chen, Woodruff, 2025-12)* &middot; **[DLLM-JEPA](https://arxiv.org/abs/2606.00091)** *(2026-05)* -- Decoupling continuous JEPA latent reasoning from discrete token generation ("Talker" and masked-diffusion language models).
+- **[The Platonic Representation Hypothesis](https://arxiv.org/abs/2405.07987)** *(Huh, Cheung, Wang, Isola, MIT, ICML 2024)* &middot; **[`galilai-group/prh-proof` (Proving & Improving PRH with JEPAs)](https://github.com/galilai-group/prh-proof)** *(MIT, ⭐ 314, [`arXiv:2610.39302`](https://arxiv.org/abs/2610.39302), Balestriero & LeCun, 2026-10)* &middot; **[`klindtlab/lejepa-identifiability` (When Does LeJEPA Learn a World Model?)](https://github.com/klindtlab/lejepa-identifiability)** *(MIT, ⭐ 150, [`arXiv:2605.26379`](https://arxiv.org/abs/2605.26379))* -- Formal cross-modal alignment and linear identifiability theorems for JEPA world models.
 
 ### Collapse Prevention Evolution
 
@@ -52,7 +63,9 @@ A **Joint-Embedding Predictive Architecture (JEPA)** learns how physical and com
 | :--- | :--- | :--- | :--- |
 | **Gen 1 (2023-2024)** | EMA + Stop-Gradient (`I-JEPA` [`2301.08243`](https://arxiv.org/abs/2301.08243), `V-JEPA` [`2404.08471`](https://arxiv.org/abs/2404.08471)) | Target encoder updated via Exponential Moving Average of context weights | Scales with tuned momentum and learning-rate schedules |
 | **Gen 2 (Nov 2025)** | `LeJEPA` `SIGReg` ([`arXiv:2511.08544`](https://arxiv.org/abs/2511.08544), [HF `lejepa-vitb16`](https://huggingface.co/OK-AI/lejepa-vitb16-pretrain-in1k)) | 1D random-projection Gaussian goodness-of-fit regularizer | Linear time/memory complexity in ~50 lines; no EMA |
-| **Gen 3 (Nov 2026)** | `SADL` ([`arXiv:2611.21596`](https://arxiv.org/abs/2611.21596), [`zju3dv/SADL`](https://github.com/zju3dv/SADL), MIT, ⭐ 261) | One-sided upstream supply penalty `S(H, sg(Z))` behind BatchNorm projectors | Drops 10-seed collapse **50 % -> 0 %**, epoch-1 rank **3.4x to 6.4x**, **0.5 % to 0.8 %** step overhead |
+| **Gen 3 (Sep-Nov 2026)** | `SADL` ([`arXiv:2611.21596`](https://arxiv.org/abs/2611.21596), [`zju3dv/SADL`](https://github.com/zju3dv/SADL), MIT, ⭐ 261) | One-sided upstream supply penalty `S(H, sg(Z))` behind BatchNorm projectors | Drops 10-seed collapse **50 % -> 0 %**, epoch-1 rank **3.4x to 6.4x**, **0.5 % to 0.8 %** step overhead |
+| **Gen 3 (Sep 2026)** | `Lambda-JEPA` `SACReg` ([`arXiv:2609.35288`](https://arxiv.org/abs/2609.35288), [`berkerdemirel/lambda-jepa`](https://github.com/berkerdemirel/lambda-jepa), ⭐ 17) | Spectral anti-collapse regularization + lambda-balance on backbone features | Targets backbone dimensional collapse directly on image and V-JEPA 2 transfer |
+| **Gen 3 (Nov 2026)** | `SVReg / Slow SVReg` ([`arXiv:2611.35007`](https://arxiv.org/abs/2611.35007), Ren et al.) | Sliced Variance Regularization balancing latent map geometry vs object content | Resolves smooth goal-progress geometry vs hard-to-predict object pose tradeoff |
 
 <details id="demo-jepa-training">
 <summary><img src="media/jepa-training-loop-collapse-evolution-thumb.webp" height="20" align="absmiddle" alt="preview thumbnail"> <b>View JEPA Training Loop & Collapse Evolution</b> <i>(Click to pop out full size)</i></summary>
@@ -74,6 +87,12 @@ A **Joint-Embedding Predictive Architecture (JEPA)** learns how physical and com
 | **Graph-JEPA** | Graphs | [`arXiv:2309.16014`](https://arxiv.org/abs/2309.16014) / [`geriskenderi/graph-jepa`](https://github.com/geriskenderi/graph-jepa) (MIT, ⭐ 66) | Subgraph latent prediction without contrastive negative pairs |
 | **T-JEPA** | Tabular | [`arXiv:2410.05016`](https://arxiv.org/abs/2410.05016) / [`jose-melo/t-jepa`](https://github.com/jose-melo/t-jepa) (MIT, ⭐ 37) | Augmentation-free tabular JEPA testing latent prediction outside perception (ICLR 2025) |
 | **S-JEPA** | Multichannel EEG | [`arXiv:2403.11772`](https://arxiv.org/abs/2403.11772) / [`gioannides/s-jepa`](https://github.com/gioannides/s-jepa) (⭐ 20) | Dynamic spatial attention enabling cross-dataset EEG transfer across electrode layouts |
+| **MJEPA** | Audio-Visual | [`arXiv:2606.25225`](https://arxiv.org/abs/2606.25225) | Unified single-encoder cross-modal audio-visual JEPA (Teotia, Bardes, Rabbat, Chopra) |
+| **Audio-JEPA** | Audio / Speech | [`arXiv:2507.02915`](https://arxiv.org/abs/2507.02915) | JEPA latent prediction across general audio, speech, and acoustic scenes |
+| **JEPA-T** | Image + Text | [`arXiv:2510.00974`](https://arxiv.org/abs/2510.00974) / [`justin-herry/JEPA-T`](https://github.com/justin-herry/JEPA-T) (MIT, ⭐ 26) | Text-fused JEPA latent conditioning paired with visual generation |
+| **Le MuMo JEPA** | Multi-Modal | [`arXiv:2603.24327`](https://arxiv.org/abs/2603.24327) / [`ciemcornelissen/le-mumo-jepa`](https://github.com/ciemcornelissen/le-mumo-jepa) (Apache-2.0, ⭐ 4) | Extends LeJEPA regularization to multimodal streams via learnable fusion tokens |
+| **Mol-JEPA** | Molecules / Bio | [`arXiv:2608.22642`](https://arxiv.org/abs/2608.22642) / [`Boehringer-Ingelheim/mol-jepa`](https://github.com/Boehringer-Ingelheim/mol-jepa) (⭐ 33) | Multimodal JEPA across molecular graphs, cellular phenotypes, binding affinity, and quantum properties |
+| **Cell-JEPA** | Single-Cell Biology | [`arXiv:2602.02093`](https://arxiv.org/abs/2602.02093) | Student-teacher EMA JEPA for scRNA-seq (`0.72` vs `0.53` AvgBIO zero-shot PBMC-10K vs `scGPT` under >90 % dropout; perturbation delta still open) |
 
 ---
 
@@ -145,13 +164,14 @@ Pre-release announcements stay quarantined in `Tier C` (`status: unverified`) un
 
 | Claim / Release | Date | Status | Artifacts | Gates Cleared |
 | :--- | :--- | :--- | :--- | :--- |
-| **Junhan Sun ("Completely Solved Multimodal JEPA")** ([Homepage](https://davidsunok.github.io/)) | 2026-12-13 | `unverified` | None published yet | `0 / 6` gates cleared as of 2026-12-15 |
+| **Junhan Sun ("Completely Solved Multimodal JEPA")** ([Homepage](https://davidsunok.github.io/), [`hhxpoint/solved-jepa`](https://github.com/hhxpoint/solved-jepa)) | 2026-12-13 | `unverified` | No official paper, code, or weights published yet | `0 / 6` official gates cleared as of 2026-12-17 |
+| **`vanwayplus/open_solved_jepa`** ([GitHub](https://github.com/vanwayplus/open_solved_jepa), MIT, ⭐ 645) | 2026-12-14 | `unverified` *(unofficial 3rd-party audit)* | Code + MuJoCo JSONs (`15.16M` train, `1.62 ms` eager / `0.44 ms` CUDA Graph, `46.7 %` 20-shot LIBERO-40, `23.3 %` LIBERO-10, `0.0 %` clutter); no `.pt` weights | `3 / 6` partial audit (`G1`/`G2`/`G5` pass; `G3` weights, `G4` matched VLA, `G6` independent replication fail) |
 
 ---
 
 ## Technical Articles, Guides & Keynotes
 
-- **[World Model Atlas Interactive Explorer](https://gerryburde.com/world-model-atlas/)** *(Gerry Burde, Dec 2026)* -- Searchable web directory filtering all 40 entries by tier, pillar, modality, open weights, and verification status.
+- **[World Model Atlas Interactive Explorer](https://gerryburde.com/world-model-atlas/)** *(Gerry Burde, Dec 2026)* -- Searchable web directory filtering all 64 entries by tier, pillar, modality, open weights, and verification status.
 - **[If JEPA Is Solved: What Unified World Models Would Change for AI, Robotics, and Compute](https://gerryburde.com/articles/if-jepa-is-solved-ramifications-for-ai-robotics-and-world-models.html)** *(Gerry Burde, Dec 2026)* -- Full breakdown of the 2025-2026 JEPA stack, 4-step training loop, coding tradeoffs, and the 6-gate rubric.
 - **[World Models: Enabling the Next AI Revolution (ETH Zurich Keynote)](https://www.youtube.com/watch?v=72Xj8k5WQX4)** *(Yann LeCun)* -- Technical lecture explaining why latent world models beat raw pixel/token reconstruction.
 - **[Colloquium Dec 11, 2025: World Models and the Future of AI (NYU Physics)](https://www.youtube.com/watch?v=2j78HCv6P5o)** *(Yann LeCun)* -- Academic colloquium outlining JEPA, self-supervised video understanding, and physical reasoning.
@@ -161,4 +181,4 @@ Pre-release announcements stay quarantined in `Tier C` (`status: unverified`) un
 
 ## Validation & License
 
-Run `make test` to execute `./scripts/validate.rs` and its embedded Rust unit tests across `README.md`, `media/`, `data/world-model-catalog.json` (`v0.0.1`), and `data/world-models-v1.json`. Licensed under [CC BY 4.0](LICENSE); arXiv bibliographic metadata in `data/world-models-v1.json` is under arXiv's [CC0 1.0 Public Domain Dedication](https://info.arxiv.org/help/license/index.html#metadata-license).
+Run `make test` to execute `./scripts/validate.rs` and its embedded Rust unit tests across `README.md`, `media/`, `data/world-model-catalog.json` (`v0.0.2`), and `data/world-models-v1.json`. Licensed under [CC BY 4.0](LICENSE); arXiv bibliographic metadata in `data/world-models-v1.json` is under arXiv's [CC0 1.0 Public Domain Dedication](https://info.arxiv.org/help/license/index.html#metadata-license).

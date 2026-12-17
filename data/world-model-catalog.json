@@ -1,13 +1,13 @@
 {
-  "schema_version": "0.0.1",
+  "schema_version": "0.0.2",
   "brand": "World Model Atlas",
   "canonical_url": "https://gerryburde.com/articles/world-model-atlas.html",
   "vanity_url": "https://gerryburde.com/world-model-atlas/",
   "github_repo": "https://github.com/Gerry9000/world-model-atlas",
   "research_atlas_workload": "world-models-v1",
-  "research_atlas_snapshot_sha256": "0e2e9994fcf9d5948ee9885db9cfdfae424e32b387b28c6e8392d4decf08b019",
+  "research_atlas_snapshot_sha256": "e6d6ac6b119620b51585285ccdd0a14883db52fb7c37c7619a36b7df847ebcaf",
   "decision_backend": "systemone-sdk:subq (subq-snap-1.3)",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "curator": "Gerry Burde",
   "canonical_analysis": "https://gerryburde.com/articles/if-jepa-is-solved-ramifications-for-ai-robotics-and-world-models.html",
   "tiers": {
@@ -675,7 +675,7 @@
       "research_pillar": "core_jepa",
       "secondary_pillars": [],
       "date": "2024-10",
-      "authors": "Hugo Thimonier, Jos\u00e9 Lucas De Melo Costa, Fabrice Popineau, Arpad Rimmel, Bich-Li\u00ean Doan",
+      "authors": "Hugo Thimonier, José Lucas De Melo Costa, Fabrice Popineau, Arpad Rimmel, Bich-Liên Doan",
       "modalities": [
         "tabular"
       ],
@@ -811,6 +811,893 @@
         "stars_checked_date": null
       },
       "summary": "Position paper arguing that scaling neural networks across modalities converges toward a shared statistical model of underlying reality."
+    },
+    {
+      "id": "llm-jepa",
+      "name": "LLM-JEPA (Large Language Models Meet JEPA)",
+      "tier": "J",
+      "research_pillar": "multimodal_vision_language",
+      "secondary_pillars": [
+        "core_jepa",
+        "code_world_models"
+      ],
+      "date": "2025-09",
+      "authors": "Hai Huang, Yann LeCun, Randall Balestriero",
+      "modalities": [
+        "text"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2509.14252",
+      "paper_url": null,
+      "github_url": "https://github.com/galilai-group/llm-jepa",
+      "github_stars": 373,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "Apache-2.0",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Joint next-token + latent JEPA embedding prediction across paired text views",
+      "key_metrics": "Improves fine-tuning generalization and overfitting resistance across Llama 3, Gemma 2, and OLMo",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Brings JEPA latent-space prediction directly into LLM pretraining and fine-tuning by aligning paired text views in embedding space alongside standard next-token loss."
+    },
+    {
+      "id": "platonic-jepa-proof",
+      "name": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+      "tier": "J",
+      "research_pillar": "theory_and_eval",
+      "secondary_pillars": [
+        "core_jepa",
+        "multimodal_vision_language"
+      ],
+      "date": "2026-10",
+      "authors": "Randall Balestriero, Yann LeCun",
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2610.39302",
+      "paper_url": null,
+      "github_url": "https://github.com/galilai-group/prh-proof",
+      "github_stars": 314,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "MIT",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Good-view JEPA alignment with Gaussian/isotropic regularization",
+      "key_metrics": "Proves Platonic Representation Theorem up to rotation; ~109M text JEPA matches or beats 72B LLMs on cross-modal alignment",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Proves that independently trained cross-modal JEPAs converge to the same representation up to rotation under good views, outperforming 72B autoregressive LLMs on cross-modal alignment at 109M scale."
+    },
+    {
+      "id": "h-jepa",
+      "name": "H-JEPA (Hierarchical JEPA World Models for Visual Planning)",
+      "tier": "J",
+      "research_pillar": "embodied_control",
+      "secondary_pillars": [
+        "core_jepa"
+      ],
+      "date": "2026-10",
+      "authors": "Wancong Zhang, Basile Terver, Michael Rabbat, Yann LeCun",
+      "modalities": [
+        "video",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2610.06805",
+      "paper_url": null,
+      "github_url": "https://github.com/kevinghst/H-JEPA",
+      "github_stars": 264,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "MIT",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "End-to-end hierarchical multi-horizon JEPA regularization",
+      "key_metrics": "Realizes LeCun's 2022 multi-scale H-JEPA architecture for long-horizon visual planning (Visual AntMaze)",
+      "benchmarks": [
+        "OGBench"
+      ],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Learns an end-to-end hierarchy of action-conditioned JEPAs predicting at progressively coarser temporal abstractions for long-horizon visual planning."
+    },
+    {
+      "id": "causal-jepa",
+      "name": "Causal-JEPA (C-JEPA: Object-Level Latent Masking)",
+      "tier": "J",
+      "research_pillar": "embodied_control",
+      "secondary_pillars": [
+        "core_jepa",
+        "theory_and_eval"
+      ],
+      "date": "2026-02",
+      "authors": "Heejeong Nam, Quentin Le Lidec, Lucas Maes, Yann LeCun, Randall Balestriero",
+      "modalities": [
+        "video",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2602.11389",
+      "paper_url": null,
+      "github_url": "https://github.com/galilai-group/cjepa",
+      "github_stars": 270,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Object-centric masked joint-embedding prediction",
+      "key_metrics": "+20% absolute counterfactual VQA gain over unmasked baseline; matches patch world models using 1% of latent features",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Extends JEPA masking from image patches to object-level latents, imposing structured partial observability that induces causal interaction dynamics at 1% of patch feature count."
+    },
+    {
+      "id": "counterfactual-jepa-wm",
+      "name": "Counterfactual World Models (JEPAs That Reason About 'What If')",
+      "tier": "J",
+      "research_pillar": "theory_and_eval",
+      "secondary_pillars": [
+        "embodied_control"
+      ],
+      "date": "2026-11",
+      "authors": "Randall Balestriero, Yann LeCun, Kerda Varaku",
+      "modalities": [
+        "video",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2611.24778",
+      "paper_url": null,
+      "github_url": "https://github.com/galilai-group/counterfactual-WM",
+      "github_stars": 76,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "MIT",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Structural latent transition + residual reuse for counterfactual rollouts",
+      "key_metrics": "Extends JEPA world models to Pearl's rung-3 counterfactual reasoning without paired counterfactual training data",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Introduces residual reuse over learned JEPA transitions so world models can evaluate alternative actions under identical hidden disturbances without paired counterfactual supervision."
+    },
+    {
+      "id": "lejepa-identifiability",
+      "name": "When Does LeJEPA Learn a World Model?",
+      "tier": "J",
+      "research_pillar": "theory_and_eval",
+      "secondary_pillars": [
+        "collapse_prevention"
+      ],
+      "date": "2026-05",
+      "authors": "David Klindt, Yann LeCun, Randall Balestriero",
+      "modalities": [
+        "video",
+        "image"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2605.26379",
+      "paper_url": null,
+      "github_url": "https://github.com/klindtlab/lejepa-identifiability",
+      "github_stars": 150,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "MIT",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "LeJEPA alignment + isotropic Gaussian SIGReg",
+      "key_metrics": "Proves linear identifiability of true latent world variables up to rotation from nonlinear pixel observations",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Establishes exact mathematical conditions under which LeJEPA linearly recovers the underlying degrees of freedom of a dynamical world from raw nonlinear pixel observations."
+    },
+    {
+      "id": "eb-jepa",
+      "name": "EB-JEPA (Meta FAIR Lightweight Energy-Based JEPA Library)",
+      "tier": "J",
+      "research_pillar": "core_jepa",
+      "secondary_pillars": [
+        "collapse_prevention",
+        "embodied_control"
+      ],
+      "date": "2026-02",
+      "authors": "Basile Terver, Randall Balestriero, Megi Dervishi, David Fan, et al.",
+      "modalities": [
+        "image",
+        "video",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2602.03604",
+      "paper_url": null,
+      "github_url": "https://github.com/facebookresearch/eb_jepa",
+      "github_stars": 833,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "Apache-2.0",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "VICReg / SIGReg / regularization-based anti-collapse (single-GPU reference recipes)",
+      "key_metrics": "Official Meta FAIR modular educational & research library spanning image, video, and Two-Rooms action planning",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Modular Meta FAIR open-source library providing clean single-GPU implementations of energy-based JEPAs across image representation learning, video dynamics, and action-conditioned planning."
+    },
+    {
+      "id": "iwm-image-world-models",
+      "name": "IWM (Learning and Leveraging World Models in Visual Representation Learning)",
+      "tier": "J",
+      "research_pillar": "core_jepa",
+      "secondary_pillars": [
+        "theory_and_eval"
+      ],
+      "date": "2024-03",
+      "authors": "Quentin Garrido, Mahmoud Assran, Nicolas Ballas, Adrien Bardes, Laurent Najman, Yann LeCun",
+      "modalities": [
+        "image"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2403.00504",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "EMA target encoder + equivariant transformation conditioning",
+      "key_metrics": "Generalizes masked image modeling beyond inpainting to global photometric and geometric latent world modeling",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": null
+      },
+      "summary": "Meta FAIR bridge generalizing JEPA masking to action-like photometric and geometric image transformations, characterizing when latent world models produce invariant vs equivariant visual features."
+    },
+    {
+      "id": "lambda-jepa",
+      "name": "Lambda-JEPA (Spectral Anti-Collapse Regularization / SACReg)",
+      "tier": "J",
+      "research_pillar": "collapse_prevention",
+      "secondary_pillars": [
+        "core_jepa"
+      ],
+      "date": "2026-09",
+      "authors": "Berker Demirel, Clementine Domine, Valentino Maiorca, Marco Fumero, et al.",
+      "modalities": [
+        "image",
+        "video"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2609.35288",
+      "paper_url": null,
+      "github_url": "https://github.com/berkerdemirel/lambda-jepa",
+      "github_stars": 17,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "SACReg spectral anti-collapse regularization + lambda-balance on backbone representations",
+      "key_metrics": "Directly targets backbone dimensional collapse (not only projector endpoints), improving image and V-JEPA 2 transfer",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Introduces Spectral Anti-Collapse Regularization (SACReg) and lambda-balance to prevent backbone dimensional collapse in image and video JEPA models."
+    },
+    {
+      "id": "content-geometry-tradeoff-jepa",
+      "name": "The Content-Geometry Tradeoff in World Models (SVReg / Latent Maps)",
+      "tier": "J",
+      "research_pillar": "collapse_prevention",
+      "secondary_pillars": [
+        "embodied_control",
+        "theory_and_eval"
+      ],
+      "date": "2026-11",
+      "authors": "Mengye Ren, Ying Wang, Christopher Hoang, Yilun Kuang",
+      "modalities": [
+        "video",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2611.35007",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Sliced Variance Regularization (SVReg) and Slow SVReg",
+      "key_metrics": "Formalizes smooth planning geometry vs slow-varying object-content retention in JEPA latent maps",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": null
+      },
+      "summary": "Characterizes the tension between smooth goal-progress geometry and hard-to-predict object content in JEPA world models and introduces SVReg / Slow SVReg to balance both."
+    },
+    {
+      "id": "jepa-reasoner",
+      "name": "JEPA-Reasoner (Decoupling Latent Reasoning from Token Generation)",
+      "tier": "J",
+      "research_pillar": "code_world_models",
+      "secondary_pillars": [
+        "multimodal_vision_language"
+      ],
+      "date": "2025-12",
+      "authors": "Bingyang Kelvin Liu, Ziyu Patrick Chen, David P. Woodruff",
+      "modalities": [
+        "text"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2512.19171",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "JEPA latent reasoning core decoupled from discrete Talker decoder",
+      "key_metrics": "Separates continuous latent-space reasoning from discrete token verbalization to reduce compounding reasoning errors",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": null
+      },
+      "summary": "Splits text reasoning into a continuous JEPA latent reasoner and a separate discrete token Talker decoder, testing the hybrid latent-planner plus discrete-decoder blueprint."
+    },
+    {
+      "id": "dllm-jepa",
+      "name": "DLLM-JEPA (JEPA for Masked Diffusion Language Models)",
+      "tier": "J",
+      "research_pillar": "code_world_models",
+      "secondary_pillars": [
+        "multimodal_vision_language"
+      ],
+      "date": "2026-05",
+      "authors": "DLLM-JEPA Authors (arXiv:2606.00091)",
+      "modalities": [
+        "text"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2606.00091",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Latent JEPA alignment paired with masked-diffusion language modeling",
+      "key_metrics": "Combines masked-diffusion discrete language modeling with latent-space JEPA prediction",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": null
+      },
+      "summary": "Integrates Joint-Embedding Predictive Architectures into masked diffusion language models to improve global semantic coherence without causal left-to-right bottlenecks."
+    },
+    {
+      "id": "jepa-anything",
+      "name": "JEPA-Anything (Orthogonal Predictive Factorization Across 7 Worlds)",
+      "tier": "J",
+      "research_pillar": "core_jepa",
+      "secondary_pillars": [
+        "theory_and_eval",
+        "multimodal_vision_language"
+      ],
+      "date": "2026-09",
+      "authors": "Taoyong Cui, Zhongyao Wang, Xinyue Xu, Weiyang Liu, Ling Yang, et al.",
+      "modalities": [
+        "video",
+        "molecules",
+        "biology",
+        "weather",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2609.20800",
+      "paper_url": null,
+      "github_url": "https://github.com/Gen-Verse/JEPA-Anything",
+      "github_stars": 434,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "Apache-2.0",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Orthogonal Predictive Factorization (OPF) across complementary latent pathways",
+      "key_metrics": "Improves all 10 matched dynamics tasks, cuts Interventional Pong error by 34.8%, and spans 7 scientific/physical domains",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Domain-agnostic JEPA using Orthogonal Predictive Factorization evaluated across vision, biology, clinical trajectories, control, molecular dynamics, physical fields, and weather."
+    },
+    {
+      "id": "unijepa",
+      "name": "UniJEPA (Unified Task-Agnostic Visual World Modeling)",
+      "tier": "J",
+      "research_pillar": "core_jepa",
+      "secondary_pillars": [
+        "embodied_control"
+      ],
+      "date": "2026-08",
+      "authors": "UniJEPA Authors (arXiv:2608.07409)",
+      "modalities": [
+        "image",
+        "video",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2608.07409",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Unified shared encoder/predictor objective across spatial, photometric, and temporal prediction",
+      "key_metrics": "Unifies I-JEPA spatial masking, IWM photometric transforms, and V-JEPA temporal/action world modeling in one recipe",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": null
+      },
+      "summary": "Consolidates fragmented image, photometric, and temporal/action JEPA training recipes into a single unified visual world-modeling architecture."
+    },
+    {
+      "id": "mjepa-audiovisual",
+      "name": "MJEPA (Simple and Scalable Audio-Visual JEPA)",
+      "tier": "J",
+      "research_pillar": "multimodal_vision_language",
+      "secondary_pillars": [
+        "core_jepa"
+      ],
+      "date": "2026-06",
+      "authors": "Revant Teotia, Adrien Bardes, Michael Rabbat, Sumit Chopra",
+      "modalities": [
+        "audio",
+        "video"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2606.25225",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Unified single-encoder cross-modal EMA JEPA objective",
+      "key_metrics": "Single shared encoder predicting masked cross-modal audio-visual latent targets without reconstruction",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": null
+      },
+      "summary": "Unified single-encoder JEPA from Meta FAIR/NYU researchers learning joint audio-visual representations via cross-modal latent prediction."
+    },
+    {
+      "id": "audio-jepa-2025",
+      "name": "Audio-JEPA (JEPA for General Audio Representation Learning)",
+      "tier": "J",
+      "research_pillar": "multimodal_vision_language",
+      "secondary_pillars": [
+        "core_jepa"
+      ],
+      "date": "2025-06",
+      "authors": "Audio-JEPA Authors (arXiv:2507.02915)",
+      "modalities": [
+        "audio"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2507.02915",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "EMA target encoder over masked audio spectrogram contexts",
+      "key_metrics": "Adapts JEPA latent prediction across general audio, speech, and environmental sound benchmarks",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": null
+      },
+      "summary": "Adapts the Joint-Embedding Predictive Architecture to general audio representation learning across speech and acoustic scenes."
+    },
+    {
+      "id": "jepa-t",
+      "name": "JEPA-T (JEPA with Text Fusion for Image Generation)",
+      "tier": "J",
+      "research_pillar": "multimodal_vision_language",
+      "secondary_pillars": [
+        "core_jepa"
+      ],
+      "date": "2025-10",
+      "authors": "JEPA-T Authors (arXiv:2510.00974)",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2510.00974",
+      "paper_url": null,
+      "github_url": "https://github.com/justin-herry/JEPA-T",
+      "github_stars": 26,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "MIT",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Text-conditioned JEPA latent predictor paired with generative decoder",
+      "key_metrics": "MIT open-source codebase fusing text conditioning into JEPA latent prediction for visual synthesis",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Couples text-fused JEPA latent prediction with visual generation, demonstrating semantic latent conditioning before decoding."
+    },
+    {
+      "id": "le-mumo-jepa",
+      "name": "Le MuMo JEPA (Multi-Modal JEPA with Learnable Fusion Tokens)",
+      "tier": "J",
+      "research_pillar": "multimodal_vision_language",
+      "secondary_pillars": [
+        "collapse_prevention"
+      ],
+      "date": "2026-03",
+      "authors": "Le MuMo JEPA Authors (arXiv:2603.24327)",
+      "modalities": [
+        "image",
+        "text",
+        "audio"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2603.24327",
+      "paper_url": null,
+      "github_url": "https://github.com/ciemcornelissen/le-mumo-jepa",
+      "github_stars": 4,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "Apache-2.0",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "LeJEPA-style regularization with learnable cross-modal fusion tokens",
+      "key_metrics": "Apache-2.0 codebase extending heuristic-free LeJEPA principles to multi-modal streams via learnable fusion tokens",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Extends LeJEPA to multi-modal self-supervised learning using learnable fusion tokens to align heterogeneous sensory streams."
+    },
+    {
+      "id": "mol-jepa",
+      "name": "Mol-JEPA (Multimodal JEPA for Molecules)",
+      "tier": "J",
+      "research_pillar": "multimodal_vision_language",
+      "secondary_pillars": [
+        "core_jepa"
+      ],
+      "date": "2026-08",
+      "authors": "Florian Rottach, Sebastian Schieferdecker, William Rudman, Randall Balestriero, et al.",
+      "modalities": [
+        "molecules",
+        "biology"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2608.22642",
+      "paper_url": null,
+      "github_url": "https://github.com/Boehringer-Ingelheim/mol-jepa",
+      "github_stars": 33,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Cross-modal molecular JEPA masking across structure, phenotypes, and quantum properties",
+      "key_metrics": "Boehringer Ingelheim + Balestriero collaboration uniting molecular graphs, cellular phenotypes, binding affinity, and quantum chemistry",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Multimodal JEPA for drug discovery and chemistry predicting across molecular structures, cellular phenotypes, binding affinities, and quantum simulations."
+    },
+    {
+      "id": "cell-jepa",
+      "name": "Cell-JEPA (Latent Representation Learning for Single-Cell Transcriptomics)",
+      "tier": "J",
+      "research_pillar": "multimodal_vision_language",
+      "secondary_pillars": [
+        "core_jepa",
+        "theory_and_eval"
+      ],
+      "date": "2026-02",
+      "authors": "Ali ElSheikh, Rui-Xi Wang, Weimin Wu, Shao-Hua Sun, Aly A. Khan, Han Liu, et al.",
+      "modalities": [
+        "biology",
+        "transcriptomics"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2602.02093",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Student-teacher EMA JEPA predicting masked cell-level latent embeddings",
+      "key_metrics": "0.72 AvgBIO zero-shot PBMC-10K clustering vs 0.53 for scGPT (+36% relative) under >90% dropout; does not yet improve perturbation effect-size deltas",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-17",
+        "stars_checked_date": null
+      },
+      "summary": "Applies student-teacher EMA JEPA to single-cell RNA-seq to avoid fitting >90% technical dropout noise, lifting zero-shot PBMC-10K AvgBIO by 36% over scGPT while documenting a gap on perturbation deltas."
+    },
+    {
+      "id": "robo-jepa",
+      "name": "RoboJEPA (Scaling Robotic Latent World Models)",
+      "tier": "J",
+      "research_pillar": "embodied_control",
+      "secondary_pillars": [
+        "core_jepa"
+      ],
+      "date": "2026-10",
+      "authors": "Artem Zholus, Nicolas Beltran-Velez, Jianhao Yuan, Sarath Chandar, et al.",
+      "modalities": [
+        "video",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2610.10515",
+      "paper_url": null,
+      "github_url": "https://github.com/facebookresearch/robo_jepa",
+      "github_stars": 110,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "Custom",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Frozen V-JEPA visual encoder + scaled multi-embodiment latent action predictor",
+      "key_metrics": "Meta FAIR scaling-law study of robotic latent world models across diverse manipulation datasets and embodiments",
+      "benchmarks": [
+        "DROID"
+      ],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Investigates scaling laws for robotic latent world models built atop frozen V-JEPA representations across dozens of manipulation datasets and embodiments."
+    },
+    {
+      "id": "jepa-wam",
+      "name": "JEPA-WAM (Vision-Language-Action Policies with JEPA World Modeling)",
+      "tier": "J",
+      "research_pillar": "embodied_control",
+      "secondary_pillars": [
+        "multimodal_vision_language"
+      ],
+      "date": "2026-08",
+      "authors": "Yihan Lin, Jiawei He, Shifeng Bao, Chen Zhao, et al.",
+      "modalities": [
+        "video",
+        "text",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2608.09381",
+      "paper_url": null,
+      "github_url": null,
+      "github_stars": null,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": null,
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "Joint-embedding future state prediction coupled with VLA policy learning",
+      "key_metrics": "Integrates JEPA physical-future prediction directly into Vision-Language-Action manipulation policies",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": null
+      },
+      "summary": "Couples Vision-Language-Action robot policies with a Joint-Embedding Predictive Architecture to ground language-conditioned manipulation in physical dynamics."
+    },
+    {
+      "id": "ad-e2e-jepa",
+      "name": "AD-E2E-JEPA (End-to-End Autonomous Driving JEPA)",
+      "tier": "J",
+      "research_pillar": "embodied_control",
+      "secondary_pillars": [
+        "core_jepa"
+      ],
+      "date": "2026-09",
+      "authors": "Haoran Zhu, Wancong Zhang, Yann LeCun, Anna Choromanska",
+      "modalities": [
+        "video",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "verified",
+      "arxiv_url": "https://arxiv.org/abs/2609.34085",
+      "paper_url": null,
+      "github_url": "https://github.com/HaoranZhuExplorer/AD-E2E-JEPA",
+      "github_stars": 85,
+      "huggingface_models": [],
+      "analysis_url": null,
+      "licenses": {
+        "arxiv_metadata": "CC0-1.0",
+        "arxiv_fulltext": "arXiv-non-exclusive",
+        "code": "Apache-2.0",
+        "weights": null
+      },
+      "snapshot_eligible": true,
+      "collapse_method": "End-to-end latent driving JEPA predictor without pixel video synthesis",
+      "key_metrics": "Latent JEPA counterpart to generative driving world models (GAIA-1/GAIA-2) with Apache-2.0 reference code",
+      "benchmarks": [],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Applies Joint-Embedding Predictive Architectures to end-to-end autonomous driving planning without paying pixel-generation compute overhead."
     },
     {
       "id": "dino-wm",
@@ -975,7 +1862,7 @@
       "research_pillar": "code_world_models",
       "secondary_pillars": [],
       "date": "2025-09",
-      "authors": "FAIR CodeGen team, Jade Copet, Quentin Carbonneaux, Gal Cohen, Jonas Gehring, Jacob Kahn, Jannik Kossen, Felix Kreuk, Emily McMilin, Michel Meyer, Yuxiang Wei, David Zhang, Kunhao Zheng, Jordi Armengol-Estap\u00e9, Pedram Bashiri, Maximilian Beck, Pierre Chambon, Abhishek Charnalia, Chris Cummins, Juliette Decugis, Zacharias V. Fisches, Fran\u00e7ois Fleuret, Fabian Gloeckle, Alex Gu, Michael Hassid, Daniel Haziza, Badr Youbi Idrissi, Christian Keller, Rahul Kindi, Hugh Leather, Gallil Maimon, Aram Markosyan, Francisco Massa, Pierre-Emmanuel Mazar\u00e9, Vegard Mella, Naila Murray, Keyur Muzumdar, Peter O'Hearn, Matteo Pagliardini, Dmitrii Pedchenko, Tal Remez, Volker Seeker, Marco Selvi, Oren Sultan, Sida Wang, Luca Wehrstedt, Ori Yoran, Lingming Zhang, Taco Cohen, Yossi Adi, Gabriel Synnaeve",
+      "authors": "FAIR CodeGen team, Jade Copet, Quentin Carbonneaux, Gal Cohen, Jonas Gehring, Jacob Kahn, Jannik Kossen, Felix Kreuk, Emily McMilin, Michel Meyer, Yuxiang Wei, David Zhang, Kunhao Zheng, Jordi Armengol-Estapé, Pedram Bashiri, Maximilian Beck, Pierre Chambon, Abhishek Charnalia, Chris Cummins, Juliette Decugis, Zacharias V. Fisches, François Fleuret, Fabian Gloeckle, Alex Gu, Michael Hassid, Daniel Haziza, Badr Youbi Idrissi, Christian Keller, Rahul Kindi, Hugh Leather, Gallil Maimon, Aram Markosyan, Francisco Massa, Pierre-Emmanuel Mazaré, Vegard Mella, Naila Murray, Keyur Muzumdar, Peter O'Hearn, Matteo Pagliardini, Dmitrii Pedchenko, Tal Remez, Volker Seeker, Marco Selvi, Oren Sultan, Sida Wang, Luca Wehrstedt, Ori Yoran, Lingming Zhang, Taco Cohen, Yossi Adi, Gabriel Synnaeve",
       "modalities": [
         "code",
         "text"
@@ -1099,7 +1986,7 @@
         "multimodal_vision_language"
       ],
       "date": "2025-01",
-      "authors": "NVIDIA, :, Niket Agarwal, Arslan Ali, Maciej Bala, Yogesh Balaji, Erik Barker, Tiffany Cai, Prithvijit Chattopadhyay, Yongxin Chen, Yin Cui, Yifan Ding, Daniel Dworakowski, Jiaojiao Fan, Michele Fenzi, Francesco Ferroni, Sanja Fidler, Dieter Fox, Songwei Ge, Yunhao Ge, Jinwei Gu, Siddharth Gururani, Ethan He, Jiahui Huang, Jacob Huffman, Pooya Jannaty, Jingyi Jin, Seung Wook Kim, Gergely Kl\u00e1r, Grace Lam, Shiyi Lan, Laura Leal-Taixe, Anqi Li, Zhaoshuo Li, Chen-Hsuan Lin, Tsung-Yi Lin, Huan Ling, Ming-Yu Liu, Xian Liu, Alice Luo, Qianli Ma, Hanzi Mao, Kaichun Mo, Arsalan Mousavian, Seungjun Nah, Sriharsha Niverty, David Page, Despoina Paschalidou, Zeeshan Patel, Lindsey Pavao, Morteza Ramezanali, Fitsum Reda, Xiaowei Ren, Vasanth Rao Naik Sabavat, Ed Schmerling, Stella Shi, Bartosz Stefaniak, Shitao Tang, Lyne Tchapmi, Przemek Tredak, Wei-Cheng Tseng, Jibin Varghese, Hao Wang, Haoxiang Wang, Heng Wang, Ting-Chun Wang, Fangyin Wei, Xinyue Wei, Jay Zhangjie Wu, Jiashu Xu, Wei Yang, Lin Yen-Chen, Xiaohui Zeng, Yu Zeng, Jing Zhang, Qinsheng Zhang, Yuxuan Zhang, Qingqing Zhao, Artur Zolkowski",
+      "authors": "NVIDIA, :, Niket Agarwal, Arslan Ali, Maciej Bala, Yogesh Balaji, Erik Barker, Tiffany Cai, Prithvijit Chattopadhyay, Yongxin Chen, Yin Cui, Yifan Ding, Daniel Dworakowski, Jiaojiao Fan, Michele Fenzi, Francesco Ferroni, Sanja Fidler, Dieter Fox, Songwei Ge, Yunhao Ge, Jinwei Gu, Siddharth Gururani, Ethan He, Jiahui Huang, Jacob Huffman, Pooya Jannaty, Jingyi Jin, Seung Wook Kim, Gergely Klár, Grace Lam, Shiyi Lan, Laura Leal-Taixe, Anqi Li, Zhaoshuo Li, Chen-Hsuan Lin, Tsung-Yi Lin, Huan Ling, Ming-Yu Liu, Xian Liu, Alice Luo, Qianli Ma, Hanzi Mao, Kaichun Mo, Arsalan Mousavian, Seungjun Nah, Sriharsha Niverty, David Page, Despoina Paschalidou, Zeeshan Patel, Lindsey Pavao, Morteza Ramezanali, Fitsum Reda, Xiaowei Ren, Vasanth Rao Naik Sabavat, Ed Schmerling, Stella Shi, Bartosz Stefaniak, Shitao Tang, Lyne Tchapmi, Przemek Tredak, Wei-Cheng Tseng, Jibin Varghese, Hao Wang, Haoxiang Wang, Heng Wang, Ting-Chun Wang, Fangyin Wei, Xinyue Wei, Jay Zhangjie Wu, Jiashu Xu, Wei Yang, Lin Yen-Chen, Xiaohui Zeng, Yu Zeng, Jing Zhang, Qinsheng Zhang, Yuxuan Zhang, Qingqing Zhao, Artur Zolkowski",
       "modalities": [
         "video",
         "text",
@@ -1139,7 +2026,7 @@
       "research_pillar": "embodied_control",
       "secondary_pillars": [],
       "date": "2024-02",
-      "authors": "Jake Bruce, Michael Dennis, Ashley Edwards, Jack Parker-Holder, Yuge Shi, Edward Hughes, Matthew Lai, Aditi Mavalankar, Richie Steigerwald, Chris Apps, Yusuf Aytar, Sarah Bechtle, Feryal Behbahani, Stephanie Chan, Nicolas Heess, Lucy Gonzalez, Simon Osindero, Sherjil Ozair, Scott Reed, Jingwei Zhang, Konrad Zolna, Jeff Clune, Nando de Freitas, Satinder Singh, Tim Rockt\u00e4schel",
+      "authors": "Jake Bruce, Michael Dennis, Ashley Edwards, Jack Parker-Holder, Yuge Shi, Edward Hughes, Matthew Lai, Aditi Mavalankar, Richie Steigerwald, Chris Apps, Yusuf Aytar, Sarah Bechtle, Feryal Behbahani, Stephanie Chan, Nicolas Heess, Lucy Gonzalez, Simon Osindero, Sherjil Ozair, Scott Reed, Jingwei Zhang, Konrad Zolna, Jeff Clune, Nando de Freitas, Satinder Singh, Tim Rocktäschel",
       "modalities": [
         "video",
         "action"
@@ -1249,7 +2136,7 @@
       "research_pillar": "embodied_control",
       "secondary_pillars": [],
       "date": "2024-05",
-      "authors": "Eloi Alonso, Adam Jelley, Vincent Micheli, Anssi Kanervisto, Amos Storkey, Tim Pearce, Fran\u00e7ois Fleuret",
+      "authors": "Eloi Alonso, Adam Jelley, Vincent Micheli, Anssi Kanervisto, Amos Storkey, Tim Pearce, François Fleuret",
       "modalities": [
         "image",
         "action"
@@ -1585,7 +2472,7 @@
         "embodied_control"
       ],
       "date": "2024-03",
-      "authors": "Alexander Khazatsky, Karl Pertsch, Suraj Nair, Ashwin Balakrishna, Sudeep Dasari, Siddharth Karamcheti, Soroush Nasiriany, Mohan Kumar Srirama, Lawrence Yunliang Chen, Kirsty Ellis, Peter David Fagan, Joey Hejna, Masha Itkina, Marion Lepert, Yecheng Jason Ma, Patrick Tree Miller, Jimmy Wu, Suneel Belkhale, Shivin Dass, Huy Ha, Arhan Jain, Abraham Lee, Youngwoon Lee, Marius Memmel, Sungjae Park, Ilija Radosavovic, Kaiyuan Wang, Albert Zhan, Kevin Black, Cheng Chi, Kyle Beltran Hatch, Shan Lin, Jingpei Lu, Jean Mercat, Abdul Rehman, Pannag R Sanketi, Archit Sharma, Cody Simpson, Quan Vuong, Homer Rich Walke, Blake Wulfe, Ted Xiao, Jonathan Heewon Yang, Arefeh Yavary, Tony Z. Zhao, Christopher Agia, Rohan Baijal, Mateo Guaman Castro, Daphne Chen, Qiuyu Chen, Trinity Chung, Jaimyn Drake, Ethan Paul Foster, Jensen Gao, Vitor Guizilini, David Antonio Herrera, Minho Heo, Kyle Hsu, Jiaheng Hu, Muhammad Zubair Irshad, Donovon Jackson, Charlotte Le, Yunshuang Li, Kevin Lin, Roy Lin, Zehan Ma, Abhiram Maddukuri, Suvir Mirchandani, Daniel Morton, Tony Nguyen, Abigail O'Neill, Rosario Scalise, Derick Seale, Victor Son, Stephen Tian, Emi Tran, Andrew E. Wang, Yilin Wu, Annie Xie, Jingyun Yang, Patrick Yin, Yunchu Zhang, Osbert Bastani, Glen Berseth, Jeannette Bohg, Ken Goldberg, Abhinav Gupta, Abhishek Gupta, Dinesh Jayaraman, Joseph J Lim, Jitendra Malik, Roberto Mart\u00edn-Mart\u00edn, Subramanian Ramamoorthy, Dorsa Sadigh, Shuran Song, Jiajun Wu, Michael C. Yip, Yuke Zhu, Thomas Kollar, Sergey Levine, Chelsea Finn",
+      "authors": "Alexander Khazatsky, Karl Pertsch, Suraj Nair, Ashwin Balakrishna, Sudeep Dasari, Siddharth Karamcheti, Soroush Nasiriany, Mohan Kumar Srirama, Lawrence Yunliang Chen, Kirsty Ellis, Peter David Fagan, Joey Hejna, Masha Itkina, Marion Lepert, Yecheng Jason Ma, Patrick Tree Miller, Jimmy Wu, Suneel Belkhale, Shivin Dass, Huy Ha, Arhan Jain, Abraham Lee, Youngwoon Lee, Marius Memmel, Sungjae Park, Ilija Radosavovic, Kaiyuan Wang, Albert Zhan, Kevin Black, Cheng Chi, Kyle Beltran Hatch, Shan Lin, Jingpei Lu, Jean Mercat, Abdul Rehman, Pannag R Sanketi, Archit Sharma, Cody Simpson, Quan Vuong, Homer Rich Walke, Blake Wulfe, Ted Xiao, Jonathan Heewon Yang, Arefeh Yavary, Tony Z. Zhao, Christopher Agia, Rohan Baijal, Mateo Guaman Castro, Daphne Chen, Qiuyu Chen, Trinity Chung, Jaimyn Drake, Ethan Paul Foster, Jensen Gao, Vitor Guizilini, David Antonio Herrera, Minho Heo, Kyle Hsu, Jiaheng Hu, Muhammad Zubair Irshad, Donovon Jackson, Charlotte Le, Yunshuang Li, Kevin Lin, Roy Lin, Zehan Ma, Abhiram Maddukuri, Suvir Mirchandani, Daniel Morton, Tony Nguyen, Abigail O'Neill, Rosario Scalise, Derick Seale, Victor Son, Stephen Tian, Emi Tran, Andrew E. Wang, Yilin Wu, Annie Xie, Jingyun Yang, Patrick Yin, Yunchu Zhang, Osbert Bastani, Glen Berseth, Jeannette Bohg, Ken Goldberg, Abhinav Gupta, Abhishek Gupta, Dinesh Jayaraman, Joseph J Lim, Jitendra Malik, Roberto Martín-Martín, Subramanian Ramamoorthy, Dorsa Sadigh, Shuran Song, Jiajun Wu, Michael C. Yip, Yuke Zhu, Thomas Kollar, Sergey Levine, Chelsea Finn",
       "modalities": [
         "video",
         "action"
@@ -1648,13 +2535,55 @@
       },
       "snapshot_eligible": false,
       "collapse_method": "Undisclosed (awaiting promised demo and open-source release)",
-      "key_metrics": "0 of 6 verification gates cleared as of 2026-12-15 (no preprint, code, or weights published)",
+      "key_metrics": "0 of 6 official verification gates cleared as of 2026-12-17 (no official preprint, code, or weights published; tracked by hhxpoint/solved-jepa and audited unofficially by vanwayplus/open_solved_jepa)",
       "benchmarks": [],
       "provenance": {
-        "verified_date": "2026-12-15",
+        "verified_date": "2026-12-17",
         "stars_checked_date": null
       },
       "summary": "December 13, 2026 social-media claim to have solved unified multimodal JEPA with a promised demo and open-source release; strictly quarantined as unverified until independent replication."
+    },
+    {
+      "id": "open-solved-jepa",
+      "name": "open_solved_jepa (Unofficial Community Audit of 'Solved JEPA')",
+      "tier": "C",
+      "research_pillar": "embodied_control",
+      "secondary_pillars": [
+        "collapse_prevention",
+        "multimodal_vision_language"
+      ],
+      "date": "2026-12-14",
+      "authors": "vanwayplus (@Evanwwwwei, Unofficial Community Reproduction)",
+      "modalities": [
+        "video",
+        "text",
+        "action"
+      ],
+      "open_weights": false,
+      "status": "unverified",
+      "arxiv_url": null,
+      "paper_url": "https://vanwayplus.github.io/open_solved_jepa/",
+      "github_url": "https://github.com/vanwayplus/open_solved_jepa",
+      "github_stars": 645,
+      "huggingface_models": [],
+      "analysis_url": "https://gerryburde.com/articles/if-jepa-is-solved-ramifications-for-ai-robotics-and-world-models.html#reality-check-gates",
+      "licenses": {
+        "arxiv_metadata": null,
+        "arxiv_fulltext": null,
+        "code": "MIT",
+        "weights": null
+      },
+      "snapshot_eligible": false,
+      "collapse_method": "Official zju3dv/SADL + SIGReg + stop-grad with corpus-centered SigLIP tangent Delta-z head",
+      "key_metrics": "15.16M train / 10.16M infer (ImageNet ResNet-18 + frozen SigLIP), 1.62 ms eager / 0.44 ms CUDA Graph (H200); zero-template 20-shot LIBERO-40 macro avg 46.7% (Spatial 30.0%, Object 66.7%, Goal 66.7%, Long 23.3%); 0.0% under duplicate-block clutter; no .pt weights shipped",
+      "benchmarks": [
+        "LIBERO-40"
+      ],
+      "provenance": {
+        "verified_date": "2026-12-16",
+        "stars_checked_date": "2026-12-16"
+      },
+      "summary": "Independent MIT-licensed reproduction and stress-test of Dec 2026 'Solved JEPA' rumors using SADL, INTACT, and centered SigLIP Delta-z alignment. Proves fast 616-2,276 Hz reflex control beats static endpoint alignment (46.7% vs 17.5% on 20-shot LIBERO), while documenting severe limits on LIBERO-10 (23.3%), memoryless Markov aliasing, and cluttered scenes (0.0%)."
     }
   ]
 }
